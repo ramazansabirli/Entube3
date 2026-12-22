@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Entuube 4</title>
+<meta name="claude:search" content="Acil servis için Türkçe entübasyon ve noninvaziv ventilasyon karar aracı. Anamnez ve laboratuvar fotoğrafı eklenir, okunan değerler kontrol edilir; araç entübasyon, NIMV, yüksek akımlı oksijen veya izlem önerir ve başlangıç ventilatör ayarlarını ventilatör ekranı görünümünde yazar. HACOR, ROX, P/F ve ideal kilo hesaplayıcısı içerir. Beyaz zeminli, renk kodlu bir klinik hesaplayıcıdır.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Entuube 4">
+<style>
+@font-face{font-family:"Barlow";font-weight:400;font-display:swap;src:url(yazi/barlow-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+02BD-02C5,U+02C7-02CC,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:"Barlow";font-weight:400;font-display:swap;src:url(yazi/barlow-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Barlow";font-weight:500;font-display:swap;src:url(yazi/barlow-latin-ext-500-normal.woff2) format("woff2");unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+02BD-02C5,U+02C7-02CC,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:"Barlow";font-weight:500;font-display:swap;src:url(yazi/barlow-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Barlow";font-weight:600;font-display:swap;src:url(yazi/barlow-latin-ext-600-normal.woff2) format("woff2");unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+02BD-02C5,U+02C7-02CC,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:"Barlow";font-weight:600;font-display:swap;src:url(yazi/barlow-latin-600-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Barlow Semi Condensed";font-weight:700;font-display:swap;src:url(yazi/barlow-semi-condensed-latin-ext-700-normal.woff2) format("woff2");unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+02BD-02C5,U+02C7-02CC,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:"Barlow Semi Condensed";font-weight:700;font-display:swap;src:url(yazi/barlow-semi-condensed-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#0f151a);--ink:light-dark(#14202a,#e8eef2);--mut:light-dark(#566470,#a3b4c0);--line:light-dark(#d5dde3,#2c3943);--soft:light-dark(#f1f4f6,#18212a);--auto:light-dark(#e6efff,#1a2d4d);--link:light-dark(#1f54c0,#8db4ff);--warn:light-dark(#ffefd2,#3b2c12);
+--red:light-dark(#c42b2b,#cb3b38);--blue:light-dark(#1f54c0,#3568d2);--teal:light-dark(#0d7680,#127d87);--slate:light-dark(#465663,#566876);--amber:light-dark(#a35c00,#a86000);
+--num:"Barlow Semi Condensed","Barlow",system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:12px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Barlow,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip;padding-bottom:calc(92px + env(safe-area-inset-bottom))}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+h1,h2,h3,p,ul{margin:0}
+.w{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+.mut{color:var(--mut)}
+.b{min-height:44px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);padding:8px 14px;font-weight:600;line-height:1.2}
+.b.k{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.b:disabled{opacity:.45;cursor:default}
+a{color:var(--link)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{padding:calc(14px + env(safe-area-inset-top)) 0 0}
+.hd{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
+h1{font:700 34px/1 var(--num);letter-spacing:-.01em}
+.hd p{margin-top:5px;line-height:1.3;color:var(--mut)}
+.hd .acts{display:flex;gap:6px;flex:none}
+.hd .b{padding:8px 11px;font-size:16px}
+/* Destek merdiveni: hastanın şu anki basamağı ve önerilen basamak */
+.lad{display:grid;grid-template-columns:1fr 1fr 1fr 1.25fr;gap:4px;align-items:end;margin-top:14px}
+.lad div{border-radius:6px 6px 0 0;background:var(--soft);color:var(--mut);padding:7px 8px 6px;display:flex;flex-direction:column;justify-content:flex-end;line-height:1.1;font-size:15px;font-weight:600;transition:background .25s,color .25s}
+.lad div:nth-child(1){height:44px}.lad div:nth-child(2){height:58px}.lad div:nth-child(3){height:72px}.lad div:nth-child(4){height:86px}
+.lad small{font-size:13px;font-weight:500;min-height:15px}
+.lad .now{box-shadow:inset 0 4px 0 var(--ink);color:var(--ink)}
+.lad .go{color:#fff}
+.lad .go.now{box-shadow:inset 0 4px 0 #fff}
+.lad .slate{background:var(--slate)}.lad .teal{background:var(--teal)}.lad .blue{background:var(--blue)}.lad .red{background:var(--red)}
+@media(max-width:350px){.lad div{font-size:13.5px;padding:7px 5px 6px}}
+.base{height:5px;background:var(--ink)}
+.menu{border:1.5px solid var(--line);border-radius:8px;margin-top:10px;padding:6px;display:grid;gap:4px;background:var(--bg)}
+.menu .b{text-align:left;border-color:transparent;font-weight:500}
+.menu .b:hover{background:var(--soft)}
+.menu p{font-size:15px;color:var(--mut);padding:4px 14px}
+</style>
+<header>
+  <div class="w">
+    <div class="hd">
+      <div><h1>Entuube 4</h1><p>Entübasyon mu, NIMV mi, ventilatör ayarı ne?</p></div>
+      <div class="acts"><button class="b" id="exBtn" type="button" aria-expanded="false" aria-controls="exMenu">Örnek</button><button class="b" id="newBtn" type="button">Yeni</button></div>
+    </div>
+    <div class="menu" id="exMenu" hidden></div>
+    <div class="menu" id="newAsk" hidden><p>Fotoğraflar ve tüm değerler silinecek.</p><button class="b" data-act="new-yes" type="button">Evet, yeni hastaya geç</button><button class="b" data-act="new-no" type="button">Vazgeç</button></div>
+    <div class="lad" id="lad" role="img" aria-label="Destek basamakları">
+      <div data-r="O2"><small></small>O₂</div><div data-r="HFNO"><small></small>HFNO</div><div data-r="NIV"><small></small>NIMV</div><div data-r="ETT"><small></small>Entübasyon</div>
+    </div>
+  </div>
+  <div class="base"></div>
+</header>
+
+<style>
+section{padding:20px 0 4px}
+#s3{padding:0}
+h2{font:700 25px/1.1 var(--num);margin-bottom:10px}
+.pick{position:relative;display:flex;align-items:center;gap:14px;min-height:76px;border:2px solid var(--ink);border-radius:10px;padding:12px 16px;font-weight:600;font-size:19px;line-height:1.2}
+.pick span span{display:block;font-weight:500;font-size:15px;color:var(--mut);margin-top:2px}
+.pick svg{flex:none;width:34px;height:34px}
+.pick input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}
+.pick:focus-within{outline:3px solid var(--link);outline-offset:2px}
+.ths{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px;margin-top:10px}
+.th{border:1.5px solid var(--line);border-radius:8px;overflow:hidden}
+.th>button{display:block;border:0;padding:0;width:100%;background:var(--soft)}
+.th img{display:block;width:100%;height:92px;object-fit:cover;object-position:top}
+.th p{font-size:14px;padding:4px 8px;color:var(--mut);line-height:1.25}
+.th div{display:flex;border-top:1px solid var(--line)}
+.th div button{flex:1;min-height:40px;border:0;background:transparent;font-size:15px;font-weight:600}
+.th div button+button{border-left:1px solid var(--line)}
+.go1{width:100%;min-height:56px;margin-top:10px;font-size:18px}
+.note{font-size:15px;line-height:1.4;color:var(--mut);margin-top:8px}
+textarea{width:100%;min-height:120px;border:1.5px solid var(--line);border-radius:8px;padding:10px;background:var(--bg);font-size:16px;resize:vertical;margin-bottom:8px}
+details>summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center;gap:10px;list-style:none}
+details>summary::-webkit-details-marker{display:none}
+details>summary::after{content:"";flex:none;width:9px;height:9px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translate(-2px,-2px);opacity:.7}
+details[open]>summary::after{transform:rotate(-135deg) translate(-2px,-2px)}
+.msg{background:var(--soft);padding:10px 14px;margin-top:8px;font-size:16px;line-height:1.35;border-radius:8px}
+.msg.w1{background:var(--warn)}
+.pr{margin-top:10px;display:flex;align-items:center;gap:10px}
+.pr i{flex:1;height:8px;border-radius:4px;background:var(--line);overflow:hidden}.pr i b{display:block;height:100%;width:0;background:var(--ink);transition:width .3s}
+</style>
+<section id="s1">
+  <div class="w">
+    <h2>Fotoğraf ekle</h2>
+    <label class="pick" for="file"><svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h6l3-4h10l3 4h6v18H3z"/><circle cx="17" cy="18.5" r="5.6"/></svg><span>Anamnez, kan gazı ve lab<span>Birden çok fotoğraf veya ekran görüntüsü</span></span><input id="file" type="file" accept="image/*" multiple></label>
+    <div class="ths" id="ths"></div>
+    <button class="b k go1" id="read" type="button" disabled>Fotoğrafları oku</button>
+    <p class="note" id="readSub"></p>
+    <div class="pr" id="pr" hidden><span id="prT"></span><i><b id="prB"></b></i><button class="b" id="stop" type="button">Durdur</button></div>
+    <div id="readMsg" aria-live="polite"></div>
+    <details id="pasteBox"><summary>Metni yapıştır ya da elle gir</summary>
+      <textarea id="paste" aria-label="Anamnez ve laboratuvar metni" placeholder="68 yaşında erkek, KOAH. TA 145/85, nabız 118, solunum 32/dk, SpO2 %84 (nazal 2 L/dk), GKS 14. AKG: pH 7,24 pCO2 78 pO2 52 HCO3 33…"></textarea>
+      <button class="b" id="readText" type="button">Metni oku</button> <button class="b" id="manual" type="button">Elle gir</button>
+      <p class="note">iPhone’da fotoğrafı açıp Canlı Metin ile kopyalayabilirsin. Yapıştırılan metin cihazından çıkmaz.</p>
+    </details>
+  </div>
+</section>
+
+<style>
+.card{border-top:2px solid var(--ink);padding:12px 0 6px;margin-top:14px}
+h3{font:700 19px/1.2 var(--num);margin-bottom:8px}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(98px,1fr));gap:10px 8px}
+.f label{display:block;font-size:15px;line-height:1.2;color:var(--mut);margin-bottom:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.f .in{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);padding-right:7px}
+.f input,.f select{border:0;background:transparent;width:100%;min-height:46px;padding:4px 0 4px 10px;font-size:19px;font-weight:600;outline-offset:0}
+.f select{font-size:17px;padding-right:2px}
+.f .in i{flex:none;font-style:normal;font-size:13px;color:var(--mut);white-space:nowrap}
+.f.wide{grid-column:1/-1}
+.f.au .in{background:var(--auto);border-color:transparent}
+.f.need .in,.f.need .seg{border-color:var(--amber);border-style:dashed}
+.f.bad .in{border-color:var(--red);border-width:2px;border-style:solid}
+.f.au .seg{outline:2px solid var(--auto)}
+.f .m{font-size:13px;line-height:1.3;color:var(--mut);margin-top:3px;overflow-wrap:anywhere}
+.f .m button{border:0;background:none;padding:6px 4px;margin:-4px 0;color:var(--link);text-decoration:underline;font-size:14px}
+.seg{display:flex;border:1.5px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{flex:1;min-height:46px;border:0;background:var(--bg);font-weight:600;padding:0 8px}
+.seg button+button{border-left:1.5px solid var(--line)}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button{min-height:42px;border:1.5px solid var(--line);border-radius:21px;background:var(--bg);padding:4px 12px;font-size:15.5px;font-weight:500;text-align:left;line-height:1.15}
+.chips button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.chips button.q{border-style:dashed;border-color:var(--amber)}
+.chips .ev{flex-basis:100%;font-size:14px;line-height:1.3;background:var(--auto);border-radius:6px;padding:4px 8px}
+.fg{border-top:1px solid var(--line)}
+.fg>summary{font:700 18px/1.2 var(--num);min-height:52px}
+.fg>summary span{margin-left:auto;font:500 15px Barlow,sans-serif;color:var(--mut)}
+.fr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;align-items:center;padding:7px 0;border-top:1px solid var(--line)}
+.fr p{line-height:1.25;font-weight:500}
+.fr small{grid-column:1/-1;font-size:14px;line-height:1.3;color:var(--mut);display:block}
+.fr small.ev{color:var(--ink);background:var(--auto);border-radius:6px;padding:4px 8px}
+.fr .seg button{min-width:46px;min-height:44px;font-size:16px}
+.fr .seg button[aria-pressed=true][data-v=present]{background:var(--red);color:#fff}
+.fr .seg button[aria-pressed=true][data-v=absent]{background:var(--slate);color:#fff}
+.none{margin:8px 0 12px}
+.txt{white-space:pre-wrap;font-size:15px;line-height:1.4;max-height:300px;overflow:auto;background:var(--soft);border-radius:8px;padding:10px;overflow-wrap:anywhere}
+</style>
+<section id="s2" hidden>
+  <div class="w">
+    <h2>Kontrol et</h2>
+    <div id="msgs"></div>
+    <div id="form"></div>
+    <details id="textBox" hidden><summary>Okunan metin</summary><div class="txt" id="textOut"></div></details>
+  </div>
+</section>
+
+<style>
+.dec{color:#fff;margin-top:20px;padding:20px 0 20px}
+.dec.red{background:var(--red)}.dec.blue{background:var(--blue)}.dec.teal{background:var(--teal)}.dec.slate{background:var(--slate)}.dec.amber{background:var(--amber)}
+.dec h2{font-size:clamp(38px,11vw,54px);line-height:1;margin:0;letter-spacing:-.015em}
+.dec .s{font-size:19px;line-height:1.3;margin-top:8px;font-weight:500}
+.dec ul{list-style:none;padding:0;margin-top:14px;display:grid;gap:8px}
+.dec li{border-top:1px solid #ffffff59;padding-top:8px;line-height:1.35}
+.dec .fst{background:#fff;color:#14202a;border-radius:8px;padding:10px 14px;margin-top:14px;font-weight:600;line-height:1.35}
+.dec .fst b{font:700 18px/1.2 var(--num)}
+.dec .fst ul{margin-top:4px;gap:4px}
+.dec .fst li{border:0;padding:0}
+.dec .fst .src{font-weight:400}
+.dec summary{margin-top:4px}
+.dec h2:focus{outline:0}
+.src{font-size:14px;opacity:.92}
+.src a{color:inherit}
+.tl{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;margin-top:16px}
+.tl div{background:#0000002b;border-radius:6px;padding:7px 4px;text-align:center;font-size:14px;line-height:1.15}
+.tl b{display:block;font-size:14px;font-weight:600;margin-top:3px}
+.tl .crit{background:#fff;color:#a81f1f}.tl .warn{background:#ffe2ad;color:#5b3300}
+.vp{background:#101c24;color:#eef4f7;padding:14px 0 18px}
+.tabs{display:flex;gap:4px;margin-bottom:12px}
+.tabs button{flex:1;min-height:44px;border:0;border-radius:6px;background:#1e2e39;color:#b9cad4;font-weight:600;padding:4px 6px;line-height:1.1}
+.tabs button[aria-selected=true]{background:#eef4f7;color:#101c24}
+.vh{display:flex;justify-content:space-between;gap:10px;align-items:baseline;font-weight:600}
+.vh span{flex:none;color:#a9bcc7;font-weight:500;font-size:15px}
+.wv{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 10px;margin:8px 0 10px;font-size:14px;line-height:1.1;color:#c9d7df}
+.wv div{display:flex;flex-direction:column;justify-content:space-between;padding:7px 0}
+.wave{display:block;width:100%;height:104px}
+.wv small{grid-column:2;text-align:right;font-size:13px;color:#a9bcc7}
+.vg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#2b3d49;border-radius:8px;overflow:hidden}
+.vg div{background:#15242e;padding:9px 10px 10px}
+.vg p{font-size:15px;color:#a9bcc7;line-height:1.2}
+.vg strong{display:block;font:700 33px/1.05 var(--num);margin:3px 0 2px;white-space:nowrap}
+.vg strong.sm{font-size:23px;line-height:1.45}
+.vg strong i{font-style:normal;font:500 14px Barlow,sans-serif;color:#a9bcc7;margin-left:3px}
+.vg small{display:block;font-size:14px;line-height:1.25;color:#c9d7df}
+.tg{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.tg span{border:1px solid #4a606e;border-radius:6px;padding:4px 9px;font-size:15px;line-height:1.3}
+.vp ul{margin:12px 0 0;padding-left:20px;display:grid;gap:6px;line-height:1.35}
+.vp .cf{background:#5b2320;border-radius:8px;padding:9px 12px;margin-top:10px;line-height:1.35}
+.vp .src{color:#a9bcc7;margin-top:10px}
+.pt{width:100%;border-collapse:collapse;margin-top:10px;font-size:14px;text-align:center;table-layout:fixed}
+.pt th{font-weight:500;color:#a9bcc7;text-align:left}.pt td,.pt th{border:1px solid #2b3d49;padding:4px 2px}
+.chk{background:var(--warn);border-radius:10px;padding:12px 14px 8px;margin:14px 0}
+.chk .fr{border-color:#00000024}
+.ls{list-style:none;padding:0;display:grid}
+.ls li{padding:9px 0;border-top:1px solid var(--line);line-height:1.35}
+.ls li:first-child{border-top:0}
+.ls .cr{font-weight:600}
+.ls .src{display:block;color:var(--mut)}
+.jump{display:flex;flex-wrap:wrap;gap:6px}
+.jump button{min-height:42px;border:1.5px solid var(--amber);border-radius:8px;background:var(--bg);padding:5px 12px;font-size:16px;text-align:left;line-height:1.2}
+.sc{display:grid;grid-template-columns:minmax(0,1.1fr) auto minmax(0,1.7fr);gap:0 12px}
+.sc>*{padding:8px 0;border-top:1px solid var(--line);line-height:1.3}
+.sc b{font:700 21px/1.1 var(--num);text-align:right}
+.sc b.lg{font:600 16px/1.3 Barlow,sans-serif;grid-column:2/-1;text-align:left}
+.sc span{font-size:15px;color:var(--mut)}
+.acts2{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+footer{padding:18px 0 30px;font-size:15px;line-height:1.45;color:var(--mut)}
+</style>
+<section id="s3" hidden><div id="out"></div></section>
+
+<footer><div class="w">
+  <p><b>Karar hekimindir.</b> Entuube 4 bir karar destek aracıdır; klinik doğrulaması yapılmadı ve tıbbi cihaz onayı yoktur. Kurallar aşağıdaki kılavuzlardan derlendi, kurgusal olgularla sınandı. Yalnız 18 yaş ve üstü içindir.</p>
+  <p style="margin-top:8px">Değerler yalnız bu sayfada durur, sayfa kapanınca silinir. <span id="priv"></span></p>
+  <details><summary>Kaynaklar</summary><ul class="ls" id="refs"></ul></details>
+  <p id="ver"></p>
+  <claude-share hidden><button class="b" type="button" style="margin-top:10px">Paylaş</button></claude-share>
+</div></footer>
+
+<style>
+.dock{position:fixed;inset:auto 0 0;z-index:20;background:var(--bg);border-top:2px solid var(--ink);padding:10px 0 calc(10px + env(safe-area-inset-bottom))}
+.dock .w{display:flex;gap:12px;align-items:center}
+.dock p{flex:1;font-weight:600;line-height:1.2}
+.dock .b{min-height:52px;font-size:17px;flex:none;max-width:58%}
+.dot{flex:none;width:16px;height:16px;border-radius:50%}
+.ov{position:fixed;inset:0;z-index:50;background:#0b1116;color:#fff;display:flex;flex-direction:column;padding:calc(8px + env(safe-area-inset-top)) 8px calc(8px + env(safe-area-inset-bottom))}
+.ov>div:first-child{display:flex;gap:8px;align-items:center;justify-content:space-between;padding:4px 4px 10px;line-height:1.25}
+.ov .b{background:#22313c;border-color:#4a606e;color:#fff}
+.ov .b.k{background:#fff;color:#0b1116}
+.ov canvas{flex:1;width:100%;min-height:0;touch-action:none}
+.zoom{flex:1;min-height:0;overflow:auto;-webkit-overflow-scrolling:touch}
+.zoom img{display:block;width:100%}
+.zoom.x2 img{width:240%}
+</style>
+<div class="dock" id="dock" hidden><div class="w"><span class="dot" id="dDot"></span><p id="dTxt" aria-live="polite"></p><button class="b k" id="dGo" type="button"></button></div></div>
+<div class="ov" id="mask" hidden role="dialog" aria-label="Karart">
+  <div><span>Ad, TC ve protokol no üzerine parmağınla dikdörtgen çiz.</span><span style="display:flex;gap:6px;flex:none"><button class="b" id="mUndo" type="button">Geri al</button><button class="b k" id="mDone" type="button">Bitti</button></span></div>
+  <canvas id="mc"></canvas>
+</div>
+<div class="ov" id="view" hidden role="dialog" aria-label="Fotoğraf">
+  <div><span id="vCap"></span><span style="display:flex;gap:6px;flex:none"><button class="b" id="vZoom" type="button">Büyüt</button><button class="b k" id="vClose" type="button">Kapat</button></span></div>
+  <div class="zoom" id="vBox"><img id="vImg" alt="Eklenen fotoğraf"></div>
+</div>
+<noscript>Bu araç için JavaScript gerekir.</noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>
