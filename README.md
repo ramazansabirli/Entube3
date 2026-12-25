@@ -10,13 +10,15 @@ Acil serviste **entübasyon mu, NIMV mi, ventilatör ayarı ne** sorusuna yanıt
 
 ## Çalıştırma
 
-Kurulum ve derleme yoktur; dosyalar statiktir.
+Açılır sayfa: **https://ramazansabirli.github.io/Entube3/**
+
+Kurulum ve derleme yoktur; dosyalar statiktir. Bilgisayarda denemek için:
 
 ```bash
 python3 -m http.server 8000   # sonra http://localhost:8000
 ```
 
-GitHub Pages’te klasörü olduğu gibi yayımlamak yeterlidir.
+GitHub Pages bu dalın (`entuube-4`) kök klasörünü yayımlar.
 
 ## Fotoğrafı kim okur?
 
